@@ -1,0 +1,5 @@
+exp_id,rows,unlabelled_-1,bad_0,good_1,labelled_rows,bad_share_of_labelled,unique_runs,runs_with_labels,has_both_classes
+1,85810,50289,24708,10813,35521,0.6956,32,25,True
+2,42034,24121,7991,9922,17913,0.4461,17,15,True
+3,107921,61153,18699,28069,46768,0.3998,34,34,True
+4,126269,68506,39348,18415,57763,0.6812,53,53,True

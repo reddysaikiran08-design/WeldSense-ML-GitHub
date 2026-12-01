@@ -1,0 +1,39 @@
+# Industrial dark theme (navy/slate surfaces, restrained cyan accent).
+# Chart colours live in src/dashboard/charts.py; page CSS in src/dashboard/theme.py.
+[theme]
+base = "dark"
+primaryColor = "#38bdf8"
+backgroundColor = "#0b1220"
+secondaryBackgroundColor = "#131d31"
+textColor = "#e6edf7"
+borderColor = "#24324c"
+linkColor = "#7dd3fc"
+codeBackgroundColor = "#131d31"
+dataframeBorderColor = "#24324c"
+dataframeHeaderBackgroundColor = "#16223a"
+dataframeHeaderTextColor = "#a9b6c9"
+font = "sans serif"
+baseRadius = "0.6rem"
+metricValueFontWeight = 600
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+showWidgetBorder = true
+blueColor = "#3987e5"
+greenColor = "#0ca30c"
+redColor = "#e05252"
+orangeColor = "#d95926"
+chartCategoricalColors = ["#3987e5", "#d95926", "#199e70", "#c98500", "#d55181", "#0ca30c", "#9085e9", "#e66767"]
+
+[theme.sidebar]
+backgroundColor = "#0e1627"
+secondaryBackgroundColor = "#16223a"
+
+[global]
+# app.py re-saves widget values so selections survive switching lazy tabs; that intentionally sets
+# widget values through session state, which would otherwise log a duplication warning.
+disableWidgetStateDuplicationWarning = true
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,5 @@
+resolution,split,images,boxes_pore,boxes_deposit,boxes_discontinuity,boxes_stain
+high,test,205,86,390,596,856
+high,trainval,817,437,1404,2381,3325
+low,test,400,707,237,849,877
+low,trainval,1600,2720,904,3394,3249

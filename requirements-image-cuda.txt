@@ -1,0 +1,9 @@
+# Optional: image branch with the CUDA 13.0 build of PyTorch (versions used for training).
+# Choose a build that matches your GPU and driver: https://pytorch.org/get-started/locally/
+# Ultralytics is AGPL-3.0.
+--extra-index-url https://download.pytorch.org/whl/cu130
+-r requirements.txt
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+ultralytics==8.4.218
+opencv-python==5.1.0.95

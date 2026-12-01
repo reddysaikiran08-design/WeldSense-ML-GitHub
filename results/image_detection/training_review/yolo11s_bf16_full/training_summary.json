@@ -1,0 +1,46 @@
+{
+  "run": "yolo11s_bf16_full",
+  "precision_mode": "bf16",
+  "train_args": {
+    "epochs": 150,
+    "imgsz": 800,
+    "batch": 16,
+    "patience": 30,
+    "seed": 42,
+    "deterministic": true,
+    "optimizer": "auto",
+    "flipud": 0.0,
+    "workers": 4,
+    "cache": false,
+    "amp": "bf16"
+  },
+  "epochs_run": 61,
+  "best_epoch": 31,
+  "selection_metric": "validation fitness = 0.1*mAP@0.5 + 0.9*mAP@0.5:0.95 (Ultralytics best.pt)",
+  "best_epoch_validation": {
+    "precision": 0.63188,
+    "recall": 0.62123,
+    "mAP50": 0.64534,
+    "mAP50_95": 0.26433
+  },
+  "final_best_pt_validation": {
+    "metrics/precision(B)": 0.6352060084571567,
+    "metrics/recall(B)": 0.6191801252905965,
+    "metrics/mAP50(B)": 0.644839559294647,
+    "metrics/mAP50-95(B)": 0.26409935422527986
+  },
+  "training_seconds": 3127.8,
+  "stability": {
+    "records": 61,
+    "stop_reasons": null,
+    "max_anchor_saturation": 0.0019595236517488956,
+    "max_logit": 3.447470188140869,
+    "batch_sizes": [
+      16
+    ],
+    "peak_gpu_reserved_gb": 6.29,
+    "gpu_total_gb": 7.96,
+    "epoch_seconds_median": 49.3
+  },
+  "test_split_used": false
+}

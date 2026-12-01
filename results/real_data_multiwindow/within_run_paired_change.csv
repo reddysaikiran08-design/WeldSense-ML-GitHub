@@ -1,0 +1,5 @@
+model,mixed_runs,median_change_pts,mean_change_pts,runs_improved,runs_worse,runs_unchanged,sign_test_p,wilcoxon_p,compared
+Logistic Regression,58,0.0,-0.30097692929940445,16,13,29,0.711071103811264,0.7655419819056988,row_plus_advanced vs row_original_14
+Random Forest,58,0.0,1.843571900556771,22,20,16,0.8776143287523154,0.7476392407384083,row_plus_advanced vs row_original_14
+Logistic Regression,58,0.0,4.591092956827532,24,11,23,0.040959591511636986,0.034139224560931325,block_multiwindow_46 vs row_original_14
+Random Forest,58,0.0,-0.10111177153005063,22,21,15,1.0,0.6887680032521075,block_multiwindow_46 vs row_original_14

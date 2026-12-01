@@ -1,0 +1,27 @@
+{
+ "model": "46-feature Logistic Regression (existing saved LOEO held-out predictions)",
+ "protocol": "nested leave-one-experiment-out; every threshold and calibrator fitted inside the training experiments of each outer fold",
+ "seed": 42,
+ "uncertainty_quantile": 0.9,
+ "novelty_quantile": 0.99,
+ "target_automated_coverage": 0.7,
+ "labelled_windows_evaluated": 157965,
+ "bootstrap": {
+  "method": "cluster bootstrap over welding runs, 1000 resamples, seed 42",
+  "risk_reduction_automated_vs_all": {
+   "estimate": 0.004505116321191827,
+   "ci95": [
+    -0.029175636551470693,
+    0.03731466338062018
+   ]
+  },
+  "aurc_gain_calibrated_uncertainty_vs_random": {
+   "estimate": -0.006667454250188887,
+   "ci95": [
+    -0.05117923787600662,
+    0.03718505422545219
+   ]
+  }
+ },
+ "runtime_s": 62.0
+}

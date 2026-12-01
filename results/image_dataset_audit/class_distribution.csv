@@ -1,0 +1,16 @@
+resolution,class,boxes,share_of_boxes,images_containing_class,share_of_images,images_with_only_this_class
+high,pore,523,0.055198,229,0.224070,0
+high,deposit,1794,0.189340,781,0.764188,0
+high,discontinuity,2977,0.314195,1022,1.000000,3
+high,stain,4181,0.441266,981,0.959883,0
+high,(no boxes),0,,0,0.000000,0
+low,pore,3427,0.264899,515,0.257500,14
+low,deposit,1141,0.088197,757,0.378500,19
+low,discontinuity,4243,0.327974,1839,0.919500,396
+low,stain,4126,0.318930,1136,0.568000,24
+low,(no boxes),0,,77,0.038500,77
+all,pore,3950,0.176245,744,0.246195,14
+all,deposit,2935,0.130957,1538,0.508934,19
+all,discontinuity,7220,0.322149,2861,0.946724,399
+all,stain,8307,0.370650,2117,0.700529,24
+all,(no boxes),0,,77,0.025480,77

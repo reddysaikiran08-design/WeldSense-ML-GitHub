@@ -1,0 +1,6 @@
+,true_pore,true_deposit,true_discontinuity,true_stain,true_background
+pred_pore,282,2,0,17,127
+pred_deposit,6,238,5,45,120
+pred_discontinuity,5,0,837,4,324
+pred_stain,10,67,4,725,324
+pred_background,374,142,267,462,0

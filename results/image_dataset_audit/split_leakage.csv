@@ -1,0 +1,3 @@
+resolution,test_images,trainval_images,test_trainval_overlap_images,val_folds_pairwise_overlap_images,train_equals_trainval_minus_val,images_in_no_split,group_rule,groups_total,groups_in_test,groups_in_trainval,groups_shared_test_and_trainval,test_images_whose_group_is_also_in_trainval,groups_shared_train_and_val_per_fold
+high,205,817,0,0,True,0,numeric prefix (undocumented meaning),5,5,5,5,205,5 5 4 4 4
+low,400,1600,0,0,True,0,acquisition id from file name,1000,361,961,322,322,203 200 199 205 195

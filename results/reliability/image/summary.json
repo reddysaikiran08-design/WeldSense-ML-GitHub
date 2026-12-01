@@ -1,0 +1,110 @@
+{
+ "detector": "YOLO11s (existing weights, unchanged)",
+ "weights_sha256": "ec21469fb17fda4b0db67dd00772b74880fbb931a9aebc9aa46103f41ffc4c33",
+ "candidate_conf": 0.05,
+ "operating_conf": 0.25,
+ "match_iou": 0.5,
+ "calibration_selected": "platt_per_class",
+ "calibration_selection_cv": [
+  {
+   "method": "identity",
+   "cv_nll": 0.5303309767209702,
+   "cv_brier": 0.17635029085996326,
+   "cv_ece_event": 0.12323955457152672
+  },
+  {
+   "method": "temperature",
+   "cv_nll": 0.5268675317774039,
+   "cv_brier": 0.17556558410931009,
+   "cv_ece_event": 0.10595692121817422
+  },
+  {
+   "method": "platt",
+   "cv_nll": 0.4737049197219745,
+   "cv_brier": 0.1524393620714878,
+   "cv_ece_event": 0.027391161444757995
+  },
+  {
+   "method": "platt_per_class",
+   "cv_nll": 0.47022046541269297,
+   "cv_brier": 0.15074061784822285,
+   "cv_ece_event": 0.02925802905698826
+  },
+  {
+   "method": "isotonic",
+   "cv_nll": 0.47951624268193027,
+   "cv_brier": 0.1524618297001222,
+   "cv_ece_event": 0.013501490316388119
+  }
+ ],
+ "uncertainty_source": "calibrated",
+ "validation_aurc_by_uncertainty_source": {
+  "calibrated": 0.4623355420793139,
+  "raw": 0.4961413209471188
+ },
+ "validation_aurc_by_w_u": {
+  "1.0": 0.4634573249468939,
+  "0.8": 0.4568208616548439,
+  "0.6": 0.4509918070927891,
+  "0.4": 0.4454722457643971,
+  "0.2": 0.4565509478097679
+ },
+ "policy": {
+  "tau_u": 14.850385198699009,
+  "tau_d": 33.170214840642544,
+  "tau_r": 58.82952888798862,
+  "w_u": 0.4,
+  "w_d": 0.6,
+  "target_coverage": 0.7
+ },
+ "knn_threshold": 0.014117656449906802,
+ "novelty_shrinkage": 0.0024814445888300357,
+ "consistency_with_saved_test_evaluation": {
+  "images_compared": 455,
+  "identical_images": 301,
+  "tp_fp_fn_totals_now": {
+   "tp": 2103,
+   "fp": 875,
+   "fn": 1389
+  },
+  "tp_fp_fn_totals_saved": {
+   "tp": 2072,
+   "fp": 830,
+   "fn": 1420
+  }
+ },
+ "bootstrap": {
+  "method": "bootstrap over acquisition groups of the test split, 1000 resamples, seed 42",
+  "risk_reduction_automated_vs_all": {
+   "estimate": 0.05654415919905492,
+   "ci95": [
+    0.03637492812513252,
+    0.07720093334532131
+   ]
+  },
+  "aurc_gain_selected_uncertainty_vs_random": {
+   "estimate": 0.014648486931751026,
+   "ci95": [
+    -0.01973346927905009,
+    0.052157510776888474
+   ]
+  },
+  "aurc_gain_selected_uncertainty_vs_detection_count": {
+   "estimate": 0.08587886556381552,
+   "ci95": [
+    0.0616026218030304,
+    0.11321300178481752
+   ]
+  }
+ },
+ "images": {
+  "train_embeddings": 2114,
+  "validation": 453,
+  "test": 455
+ },
+ "candidates": {
+  "validation": 6633,
+  "test": 6780
+ },
+ "runtime_s": 192.8
+}

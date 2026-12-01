@@ -1,0 +1,60 @@
+# Hidden tool and editor folders (required ones are kept)
+.*/
+!.streamlit/
+!.github/
+.streamlit/secrets.toml
+
+# Environments, caches, operating-system and Office files
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.cache
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Data: instructions only
+/data/*
+!/data/README.md
+
+# Models and large binaries: instructions only
+/models/*
+!/models/README.md
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+*.npz
+*.npy
+*.parquet
+*.zip
+*.7z
+*.tar.gz
+
+# Training runs, logs and regenerated outputs that are not distributed
+/runs/
+*.log
+*.jsonl
+/results/models/
+/results/metrics.json
+/results/real_data_models/
+/results/image_detection/runs/
+/results/image_detection/data_preparation/
+
+# LaTeX by-products
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,8 @@
+# Optional: image branch (LoHi-WELD, YOLO11s) with the default PyTorch build from PyPI (CPU on Windows). Not tested.
+# For the CUDA build used in training, install requirements-image-cuda.txt instead.
+# Ultralytics is AGPL-3.0.
+-r requirements.txt
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.218
+opencv-python==5.1.0.95
